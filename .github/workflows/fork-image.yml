@@ -9,7 +9,6 @@ on:
   push:
     branches:
       - main
-      - claude/fork-image-workflow
     paths-ignore:
       - "**/*.md"
       - "docs/**"
